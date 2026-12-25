@@ -1,0 +1,54 @@
+## All proprietary files from this list, unless pinned and noted otherwise,
+## are from Motorola Moto g57 power (mumba) (17 A171WAAH.31-9-4).
+
+# Stock Moto Dolby (apps and permissions, extracted from onyx OS3.0.7.0.WOLMIXM)
+system/app/MotoDolbyDax3/MotoDolbyDax3.apk;OVERRIDES=MusicFX
+system/app/MotoSignature2App/MotoSignature2App.apk
+system/etc/permissions/com.motorola.dolby.dolbyui.dax3.features.xml
+system/etc/permissions/com.motorola.frameworks.core.addon.xml
+system/etc/permissions/motoaudioeffectsdk.xml
+system/etc/sysconfig/hiddenapi-whitelist-com.motorola.dolby.dolbyui.xml
+system/framework/com.motorola.frameworks.core.addon.jar
+system/framework/motoaudioeffectsdk.jar
+system_ext/etc/enable-disable-packages/enable-disable-com.motorola.sstservice.xml
+system_ext/etc/permissions/com.dolby.daxservice.xml
+system_ext/etc/permissions/feature-com.motorola.sstservice.xml
+system_ext/etc/permissions/privapp-permissions-com.motorola.sstservice.xml
+system_ext/priv-app/MotoSstSoundService/MotoSstSoundService.apk
+system_ext/priv-app/daxService/daxService.apk
+product/etc/default-permissions/default-permissions-com.motorola.dolby.dolbyui.xml
+product/etc/motorola/bgintents/com.motorola.dynamicvolume.bgintents.xml
+product/etc/permissions/privapp-permissions-com.motorola.dynamicvolume.xml
+product/etc/sysconfig/hiddenapi-whitelist-com.motorola.dynamicvolume.xml
+product/priv-app/MotoMultiVolume/MotoMultiVolume.apk
+
+# Dolby
+vendor/bin/hw/vendor.dolby.dms.service
+vendor/bin/hw/vendor.dolby.media.c2-default-service-dax
+vendor/etc/dolby/dax-default-spatializer.xml
+vendor/etc/dolby/dax-default.xml
+vendor/etc/dolby/dax-default_retin.xml
+vendor/etc/dolby/dax-moto_1.xml
+vendor/etc/dolby/dax-moto_2.xml
+vendor/etc/dolby/dax-moto_3.xml
+vendor/etc/init/dms-service.rc
+vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc
+vendor/etc/vintf/manifest/dms-service.xml
+vendor/etc/vintf/manifest/vendor.dolby.media.c2-default-service-dax.xml
+vendor/lib64/liboem_specific.so
+vendor/lib64/libdeccfg.so
+vendor/lib64/libdmshal.so
+vendor/lib64/libdlbdsservice.so
+vendor/lib64/libdlbpreg.so
+vendor/lib64/libcodec2_store_dolby.so
+vendor/lib64/libcodec2_soft_ac4dec.so
+vendor/lib64/libcodec2_soft_ddpdec.so
+vendor/lib64/vendor.dolby.dms-V1-ndk.so
+vendor/lib64/vendor.dolby.hardware.dms@2.0.so
+vendor/lib64/libdapparamstorage.so
+vendor/lib64/soundfx/libdlbvolaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libswdapaidl.so;DISABLE_DEPS
+vendor/lib64/soundfx/libswgamedapaidl.so;DISABLE_DEPS
+-vendor/lib64/soundfx/libswspatializeraidl.so;DISABLE_DEPS|9db293a7f465df4b4e7081a8a31dededa4c2fa64
+-vendor/lib64/libspatializerparamstorage.so|05fd3fda9d6fd165a5ecdddc302f68bb5fc4ab4d
+vendor/etc/media_codecs_dolby_audio.xml
